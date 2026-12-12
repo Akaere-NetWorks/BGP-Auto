@@ -1,234 +1,234 @@
-2026-12-11 13:51:07,120 - INFO - Found 4 config file(s)
-2026-12-11 13:51:07,120 - INFO - 
+2026-12-12 13:48:45,855 - INFO - Found 4 config file(s)
+2026-12-12 13:48:45,855 - INFO - 
 ======================================================================
-2026-12-11 13:51:07,120 - INFO - Processing config file: stuix.toml
-2026-12-11 13:51:07,120 - INFO - ======================================================================
-2026-12-11 13:51:07,121 - INFO - Found 13 enabled section(s)
-2026-12-11 13:51:07,121 - INFO - 
+2026-12-12 13:48:45,855 - INFO - Processing config file: stuix.toml
+2026-12-12 13:48:45,855 - INFO - ======================================================================
+2026-12-12 13:48:45,856 - INFO - Found 13 enabled section(s)
+2026-12-12 13:48:45,856 - INFO - 
 Processing: DOWNSTREAM_PREFIX_AS215172
-2026-12-11 13:51:07,121 - INFO -   AS Number: AS-JYL
-2026-12-11 13:51:07,121 - INFO -   IPv6: True
-2026-12-11 13:51:07,121 - INFO - Executing command: bgpq4 -6 -b -l define DOWNSTREAM_PREFIX_AS215172 AS-JYL
-2026-12-11 13:51:07,511 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS215172.conf
-2026-12-11 13:51:07,511 - INFO - 
+2026-12-12 13:48:45,856 - INFO -   AS Number: AS-JYL
+2026-12-12 13:48:45,856 - INFO -   IPv6: True
+2026-12-12 13:48:45,856 - INFO - Executing command: bgpq4 -6 -b -l define DOWNSTREAM_PREFIX_AS215172 AS-JYL
+2026-12-12 13:48:46,405 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS215172.conf
+2026-12-12 13:48:46,405 - INFO - 
 Processing: DOWNSTREAM_PREFIX_AS215172_IPV4
-2026-12-11 13:51:07,511 - INFO -   AS Number: AS-JYL
-2026-12-11 13:51:07,511 - INFO -   IPv6: False
-2026-12-11 13:51:07,511 - INFO - Executing command: bgpq4 -b -l define DOWNSTREAM_PREFIX_AS215172_IPV4 AS-JYL
-2026-12-11 13:51:07,685 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS215172_IPV4.conf
-2026-12-11 13:51:07,685 - INFO - 
+2026-12-12 13:48:46,405 - INFO -   AS Number: AS-JYL
+2026-12-12 13:48:46,405 - INFO -   IPv6: False
+2026-12-12 13:48:46,405 - INFO - Executing command: bgpq4 -b -l define DOWNSTREAM_PREFIX_AS215172_IPV4 AS-JYL
+2026-12-12 13:48:46,693 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS215172_IPV4.conf
+2026-12-12 13:48:46,693 - INFO - 
 Processing: DOWNSTREAM_PREFIX_AS211729
-2026-12-11 13:51:07,686 - INFO -   AS Number: AS211729
-2026-12-11 13:51:07,686 - INFO -   IPv6: True
-2026-12-11 13:51:07,686 - INFO - Executing command: bgpq4 -6 -b -l define DOWNSTREAM_PREFIX_AS211729 AS211729
-2026-12-11 13:51:07,856 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS211729.conf
-2026-12-11 13:51:07,856 - INFO - 
+2026-12-12 13:48:46,694 - INFO -   AS Number: AS211729
+2026-12-12 13:48:46,694 - INFO -   IPv6: True
+2026-12-12 13:48:46,694 - INFO - Executing command: bgpq4 -6 -b -l define DOWNSTREAM_PREFIX_AS211729 AS211729
+2026-12-12 13:48:46,945 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS211729.conf
+2026-12-12 13:48:46,946 - INFO - 
 Processing: DOWNSTREAM_PREFIX_AS12198
-2026-12-11 13:51:07,856 - INFO -   AS Number: AS-JSMSR
-2026-12-11 13:51:07,856 - INFO -   IPv6: True
-2026-12-11 13:51:07,856 - INFO - Executing command: bgpq4 -6 -b -l define DOWNSTREAM_PREFIX_AS12198 AS-JSMSR
-2026-12-11 13:51:08,054 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS12198.conf
-2026-12-11 13:51:08,054 - INFO - 
+2026-12-12 13:48:46,946 - INFO -   AS Number: AS-JSMSR
+2026-12-12 13:48:46,946 - INFO -   IPv6: True
+2026-12-12 13:48:46,946 - INFO - Executing command: bgpq4 -6 -b -l define DOWNSTREAM_PREFIX_AS12198 AS-JSMSR
+2026-12-12 13:48:47,234 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS12198.conf
+2026-12-12 13:48:47,234 - INFO - 
 Processing: DOWNSTREAM_PREFIX_AS210352
-2026-12-11 13:51:08,054 - INFO -   AS Number: AS210352
-2026-12-11 13:51:08,054 - INFO -   IPv6: True
-2026-12-11 13:51:08,054 - INFO - Executing command: bgpq4 -6 -b -l define DOWNSTREAM_PREFIX_AS210352 AS210352
-2026-12-11 13:51:08,224 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS210352.conf
-2026-12-11 13:51:08,224 - INFO - 
+2026-12-12 13:48:47,234 - INFO -   AS Number: AS210352
+2026-12-12 13:48:47,234 - INFO -   IPv6: True
+2026-12-12 13:48:47,234 - INFO - Executing command: bgpq4 -6 -b -l define DOWNSTREAM_PREFIX_AS210352 AS210352
+2026-12-12 13:48:47,489 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS210352.conf
+2026-12-12 13:48:47,489 - INFO - 
 Processing: DOWNSTREAM_PREFIX_AS204539_IPV4
-2026-12-11 13:51:08,224 - INFO -   AS Number: AS-AXIC
-2026-12-11 13:51:08,224 - INFO -   IPv6: False
-2026-12-11 13:51:08,224 - INFO - Executing command: bgpq4 -b -l define DOWNSTREAM_PREFIX_AS204539_IPV4 AS-AXIC
-2026-12-11 13:51:08,477 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS204539_IPV4.conf
-2026-12-11 13:51:08,477 - INFO - 
+2026-12-12 13:48:47,489 - INFO -   AS Number: AS-AXIC
+2026-12-12 13:48:47,489 - INFO -   IPv6: False
+2026-12-12 13:48:47,489 - INFO - Executing command: bgpq4 -b -l define DOWNSTREAM_PREFIX_AS204539_IPV4 AS-AXIC
+2026-12-12 13:48:47,857 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS204539_IPV4.conf
+2026-12-12 13:48:47,857 - INFO - 
 Processing: DOWNSTREAM_PREFIX_AS204539_IPV46
-2026-12-11 13:51:08,477 - INFO -   AS Number: AS-AXIC
-2026-12-11 13:51:08,477 - INFO -   IPv6: True
-2026-12-11 13:51:08,477 - INFO - Executing command: bgpq4 -6 -b -l define DOWNSTREAM_PREFIX_AS204539_IPV46 AS-AXIC
-2026-12-11 13:51:08,795 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS204539_IPV46.conf
-2026-12-11 13:51:08,795 - INFO - 
+2026-12-12 13:48:47,857 - INFO -   AS Number: AS-AXIC
+2026-12-12 13:48:47,857 - INFO -   IPv6: True
+2026-12-12 13:48:47,857 - INFO - Executing command: bgpq4 -6 -b -l define DOWNSTREAM_PREFIX_AS204539_IPV46 AS-AXIC
+2026-12-12 13:48:48,310 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS204539_IPV46.conf
+2026-12-12 13:48:48,310 - INFO - 
 Processing: DOWNSTREAM_PREFIX_AS140915
-2026-12-11 13:51:08,795 - INFO -   AS Number: AS140915:AS-MKNT
-2026-12-11 13:51:08,795 - INFO -   IPv6: True
-2026-12-11 13:51:08,795 - INFO - Executing command: bgpq4 -6 -b -l define DOWNSTREAM_PREFIX_AS140915 AS140915:AS-MKNT
-2026-12-11 13:51:09,107 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS140915.conf
-2026-12-11 13:51:09,108 - INFO - 
+2026-12-12 13:48:48,310 - INFO -   AS Number: AS140915:AS-MKNT
+2026-12-12 13:48:48,310 - INFO -   IPv6: True
+2026-12-12 13:48:48,311 - INFO - Executing command: bgpq4 -6 -b -l define DOWNSTREAM_PREFIX_AS140915 AS140915:AS-MKNT
+2026-12-12 13:48:48,799 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS140915.conf
+2026-12-12 13:48:48,799 - INFO - 
 Processing: DOWNSTREAM_PREFIX_AS216299
-2026-12-11 13:51:09,108 - INFO -   AS Number: AS216299
-2026-12-11 13:51:09,108 - INFO -   IPv6: True
-2026-12-11 13:51:09,108 - INFO - Executing command: bgpq4 -6 -b -l define DOWNSTREAM_PREFIX_AS216299 AS216299
-2026-12-11 13:51:09,281 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS216299.conf
-2026-12-11 13:51:09,281 - INFO - 
+2026-12-12 13:48:48,799 - INFO -   AS Number: AS216299
+2026-12-12 13:48:48,799 - INFO -   IPv6: True
+2026-12-12 13:48:48,799 - INFO - Executing command: bgpq4 -6 -b -l define DOWNSTREAM_PREFIX_AS216299 AS216299
+2026-12-12 13:48:49,052 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS216299.conf
+2026-12-12 13:48:49,052 - INFO - 
 Processing: DOWNSTREAM_PREFIX_AS154185
-2026-12-11 13:51:09,281 - INFO -   AS Number: AS154185
-2026-12-11 13:51:09,281 - INFO -   IPv6: True
-2026-12-11 13:51:09,281 - INFO - Executing command: bgpq4 -6 -b -l define DOWNSTREAM_PREFIX_AS154185 AS154185
-2026-12-11 13:51:09,454 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS154185.conf
-2026-12-11 13:51:09,454 - INFO - 
+2026-12-12 13:48:49,052 - INFO -   AS Number: AS154185
+2026-12-12 13:48:49,052 - INFO -   IPv6: True
+2026-12-12 13:48:49,053 - INFO - Executing command: bgpq4 -6 -b -l define DOWNSTREAM_PREFIX_AS154185 AS154185
+2026-12-12 13:48:49,306 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS154185.conf
+2026-12-12 13:48:49,306 - INFO - 
 Processing: DOWNSTREAM_PREFIX_AS208223_IPV4
-2026-12-11 13:51:09,454 - INFO -   AS Number: AS208223:AS-ALL
-2026-12-11 13:51:09,454 - INFO -   IPv6: False
-2026-12-11 13:51:09,454 - INFO - Executing command: bgpq4 -b -l define DOWNSTREAM_PREFIX_AS208223_IPV4 AS208223:AS-ALL
-2026-12-11 13:51:09,651 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS208223_IPV4.conf
-2026-12-11 13:51:09,651 - INFO - 
+2026-12-12 13:48:49,306 - INFO -   AS Number: AS208223:AS-ALL
+2026-12-12 13:48:49,306 - INFO -   IPv6: False
+2026-12-12 13:48:49,306 - INFO - Executing command: bgpq4 -b -l define DOWNSTREAM_PREFIX_AS208223_IPV4 AS208223:AS-ALL
+2026-12-12 13:48:49,595 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS208223_IPV4.conf
+2026-12-12 13:48:49,595 - INFO - 
 Processing: DOWNSTREAM_PREFIX_AS199794
-2026-12-11 13:51:09,651 - INFO -   AS Number: AS199794
-2026-12-11 13:51:09,651 - INFO -   IPv6: True
-2026-12-11 13:51:09,652 - INFO - Executing command: bgpq4 -6 -b -l define DOWNSTREAM_PREFIX_AS199794 AS199794
-2026-12-11 13:51:09,821 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS199794.conf
-2026-12-11 13:51:09,822 - INFO - 
+2026-12-12 13:48:49,595 - INFO -   AS Number: AS199794
+2026-12-12 13:48:49,595 - INFO -   IPv6: True
+2026-12-12 13:48:49,595 - INFO - Executing command: bgpq4 -6 -b -l define DOWNSTREAM_PREFIX_AS199794 AS199794
+2026-12-12 13:48:49,848 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS199794.conf
+2026-12-12 13:48:49,848 - INFO - 
 Processing: DOWNSTREAM_PREFIX_AS197817
-2026-12-11 13:51:09,822 - INFO -   AS Number: AS197817
-2026-12-11 13:51:09,822 - INFO -   IPv6: True
-2026-12-11 13:51:09,822 - INFO - Executing command: bgpq4 -6 -b -l define DOWNSTREAM_PREFIX_AS197817 AS197817
-2026-12-11 13:51:09,992 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS197817.conf
-2026-12-11 13:51:09,992 - INFO - 
+2026-12-12 13:48:49,848 - INFO -   AS Number: AS197817
+2026-12-12 13:48:49,848 - INFO -   IPv6: True
+2026-12-12 13:48:49,848 - INFO - Executing command: bgpq4 -6 -b -l define DOWNSTREAM_PREFIX_AS197817 AS197817
+2026-12-12 13:48:50,102 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS197817.conf
+2026-12-12 13:48:50,102 - INFO - 
 Merging 13 file(s)...
-2026-12-11 13:51:09,994 - INFO - Merged to: /__w/BGP-Auto/BGP-Auto/output/stuix/filtersprefix.conf
-2026-12-11 13:51:09,994 - INFO - ✓ Config file stuix.toml processed successfully
-2026-12-11 13:51:09,994 - INFO - 
+2026-12-12 13:48:50,104 - INFO - Merged to: /__w/BGP-Auto/BGP-Auto/output/stuix/filtersprefix.conf
+2026-12-12 13:48:50,104 - INFO - ✓ Config file stuix.toml processed successfully
+2026-12-12 13:48:50,104 - INFO - 
 Generating HTML report...
-2026-12-11 13:51:10,000 - INFO - HTML detail page saved to: /__w/BGP-Auto/BGP-Auto/html/stuix_detail.html
-2026-12-11 13:51:10,000 - INFO - 
+2026-12-12 13:48:50,109 - INFO - HTML detail page saved to: /__w/BGP-Auto/BGP-Auto/html/stuix_detail.html
+2026-12-12 13:48:50,109 - INFO - 
 Generating route change diffs...
-2026-12-11 13:51:10,004 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS215172.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/stuix/filters/DOWNSTREAM_PREFIX_AS215172.conf']' returned non-zero exit status 128.
-2026-12-11 13:51:10,007 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS215172_IPV4.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/stuix/filters/DOWNSTREAM_PREFIX_AS215172_IPV4.conf']' returned non-zero exit status 128.
-2026-12-11 13:51:10,010 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS211729.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/stuix/filters/DOWNSTREAM_PREFIX_AS211729.conf']' returned non-zero exit status 128.
-2026-12-11 13:51:10,013 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS12198.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/stuix/filters/DOWNSTREAM_PREFIX_AS12198.conf']' returned non-zero exit status 128.
-2026-12-11 13:51:10,015 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS210352.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/stuix/filters/DOWNSTREAM_PREFIX_AS210352.conf']' returned non-zero exit status 128.
-2026-12-11 13:51:10,022 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS204539_IPV4.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/stuix/filters/DOWNSTREAM_PREFIX_AS204539_IPV4.conf']' returned non-zero exit status 128.
-2026-12-11 13:51:10,041 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS204539_IPV46.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/stuix/filters/DOWNSTREAM_PREFIX_AS204539_IPV46.conf']' returned non-zero exit status 128.
-2026-12-11 13:51:10,060 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS140915.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/stuix/filters/DOWNSTREAM_PREFIX_AS140915.conf']' returned non-zero exit status 128.
-2026-12-11 13:51:10,064 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS216299.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/stuix/filters/DOWNSTREAM_PREFIX_AS216299.conf']' returned non-zero exit status 128.
-2026-12-11 13:51:10,066 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS154185.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/stuix/filters/DOWNSTREAM_PREFIX_AS154185.conf']' returned non-zero exit status 128.
-2026-12-11 13:51:10,069 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS208223_IPV4.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/stuix/filters/DOWNSTREAM_PREFIX_AS208223_IPV4.conf']' returned non-zero exit status 128.
-2026-12-11 13:51:10,071 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS199794.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/stuix/filters/DOWNSTREAM_PREFIX_AS199794.conf']' returned non-zero exit status 128.
-2026-12-11 13:51:10,074 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS197817.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/stuix/filters/DOWNSTREAM_PREFIX_AS197817.conf']' returned non-zero exit status 128.
-2026-12-11 13:51:10,112 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/stuix/filtersprefix.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/stuix/filtersprefix.conf']' returned non-zero exit status 128.
-2026-12-11 13:51:10,114 - INFO - No git history found for stuix, skipping diff generation
-2026-12-11 13:51:10,114 - INFO - 
+2026-12-12 13:48:50,112 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS215172.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/stuix/filters/DOWNSTREAM_PREFIX_AS215172.conf']' returned non-zero exit status 128.
+2026-12-12 13:48:50,115 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS215172_IPV4.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/stuix/filters/DOWNSTREAM_PREFIX_AS215172_IPV4.conf']' returned non-zero exit status 128.
+2026-12-12 13:48:50,117 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS211729.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/stuix/filters/DOWNSTREAM_PREFIX_AS211729.conf']' returned non-zero exit status 128.
+2026-12-12 13:48:50,119 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS12198.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/stuix/filters/DOWNSTREAM_PREFIX_AS12198.conf']' returned non-zero exit status 128.
+2026-12-12 13:48:50,121 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS210352.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/stuix/filters/DOWNSTREAM_PREFIX_AS210352.conf']' returned non-zero exit status 128.
+2026-12-12 13:48:50,127 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS204539_IPV4.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/stuix/filters/DOWNSTREAM_PREFIX_AS204539_IPV4.conf']' returned non-zero exit status 128.
+2026-12-12 13:48:50,141 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS204539_IPV46.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/stuix/filters/DOWNSTREAM_PREFIX_AS204539_IPV46.conf']' returned non-zero exit status 128.
+2026-12-12 13:48:50,156 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS140915.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/stuix/filters/DOWNSTREAM_PREFIX_AS140915.conf']' returned non-zero exit status 128.
+2026-12-12 13:48:50,159 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS216299.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/stuix/filters/DOWNSTREAM_PREFIX_AS216299.conf']' returned non-zero exit status 128.
+2026-12-12 13:48:50,161 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS154185.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/stuix/filters/DOWNSTREAM_PREFIX_AS154185.conf']' returned non-zero exit status 128.
+2026-12-12 13:48:50,164 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS208223_IPV4.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/stuix/filters/DOWNSTREAM_PREFIX_AS208223_IPV4.conf']' returned non-zero exit status 128.
+2026-12-12 13:48:50,166 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS199794.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/stuix/filters/DOWNSTREAM_PREFIX_AS199794.conf']' returned non-zero exit status 128.
+2026-12-12 13:48:50,168 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/stuix/filters/DOWNSTREAM_PREFIX_AS197817.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/stuix/filters/DOWNSTREAM_PREFIX_AS197817.conf']' returned non-zero exit status 128.
+2026-12-12 13:48:50,199 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/stuix/filtersprefix.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/stuix/filtersprefix.conf']' returned non-zero exit status 128.
+2026-12-12 13:48:50,200 - INFO - No git history found for stuix, skipping diff generation
+2026-12-12 13:48:50,200 - INFO - 
 ======================================================================
-2026-12-11 13:51:10,114 - INFO - Processing config file: kcix.toml
-2026-12-11 13:51:10,114 - INFO - ======================================================================
-2026-12-11 13:51:10,114 - INFO - Found 2 enabled section(s)
-2026-12-11 13:51:10,114 - INFO - 
+2026-12-12 13:48:50,200 - INFO - Processing config file: kcix.toml
+2026-12-12 13:48:50,200 - INFO - ======================================================================
+2026-12-12 13:48:50,200 - INFO - Found 2 enabled section(s)
+2026-12-12 13:48:50,200 - INFO - 
 Processing: DOWNSTREAM_PREFIX_AS204539_IPV4
-2026-12-11 13:51:10,114 - INFO -   AS Number: AS-AXIC
-2026-12-11 13:51:10,114 - INFO -   IPv6: False
-2026-12-11 13:51:10,114 - INFO - Executing command: bgpq4 -b -l define DOWNSTREAM_PREFIX_AS204539_IPV4 AS-AXIC
-2026-12-11 13:51:10,368 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/kcix/filters/DOWNSTREAM_PREFIX_AS204539_IPV4.conf
-2026-12-11 13:51:10,368 - INFO - 
+2026-12-12 13:48:50,200 - INFO -   AS Number: AS-AXIC
+2026-12-12 13:48:50,200 - INFO -   IPv6: False
+2026-12-12 13:48:50,200 - INFO - Executing command: bgpq4 -b -l define DOWNSTREAM_PREFIX_AS204539_IPV4 AS-AXIC
+2026-12-12 13:48:50,570 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/kcix/filters/DOWNSTREAM_PREFIX_AS204539_IPV4.conf
+2026-12-12 13:48:50,570 - INFO - 
 Processing: DOWNSTREAM_PREFIX_AS204539_IPV46
-2026-12-11 13:51:10,368 - INFO -   AS Number: AS-AXIC
-2026-12-11 13:51:10,368 - INFO -   IPv6: True
-2026-12-11 13:51:10,368 - INFO - Executing command: bgpq4 -6 -b -l define DOWNSTREAM_PREFIX_AS204539_IPV46 AS-AXIC
-2026-12-11 13:51:10,708 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/kcix/filters/DOWNSTREAM_PREFIX_AS204539_IPV46.conf
-2026-12-11 13:51:10,708 - INFO - 
+2026-12-12 13:48:50,570 - INFO -   AS Number: AS-AXIC
+2026-12-12 13:48:50,570 - INFO -   IPv6: True
+2026-12-12 13:48:50,570 - INFO - Executing command: bgpq4 -6 -b -l define DOWNSTREAM_PREFIX_AS204539_IPV46 AS-AXIC
+2026-12-12 13:48:51,023 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/kcix/filters/DOWNSTREAM_PREFIX_AS204539_IPV46.conf
+2026-12-12 13:48:51,023 - INFO - 
 Merging 2 file(s)...
-2026-12-11 13:51:10,709 - INFO - Merged to: /__w/BGP-Auto/BGP-Auto/output/kcix/filtersprefix.conf
-2026-12-11 13:51:10,709 - INFO - ✓ Config file kcix.toml processed successfully
-2026-12-11 13:51:10,709 - INFO - 
+2026-12-12 13:48:51,024 - INFO - Merged to: /__w/BGP-Auto/BGP-Auto/output/kcix/filtersprefix.conf
+2026-12-12 13:48:51,024 - INFO - ✓ Config file kcix.toml processed successfully
+2026-12-12 13:48:51,024 - INFO - 
 Generating HTML report...
-2026-12-11 13:51:10,711 - INFO - HTML detail page saved to: /__w/BGP-Auto/BGP-Auto/html/kcix_detail.html
-2026-12-11 13:51:10,711 - INFO - 
+2026-12-12 13:48:51,026 - INFO - HTML detail page saved to: /__w/BGP-Auto/BGP-Auto/html/kcix_detail.html
+2026-12-12 13:48:51,026 - INFO - 
 Generating route change diffs...
-2026-12-11 13:51:10,718 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/kcix/filters/DOWNSTREAM_PREFIX_AS204539_IPV4.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/kcix/filters/DOWNSTREAM_PREFIX_AS204539_IPV4.conf']' returned non-zero exit status 128.
-2026-12-11 13:51:10,736 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/kcix/filters/DOWNSTREAM_PREFIX_AS204539_IPV46.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/kcix/filters/DOWNSTREAM_PREFIX_AS204539_IPV46.conf']' returned non-zero exit status 128.
-2026-12-11 13:51:10,761 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/kcix/filtersprefix.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/kcix/filtersprefix.conf']' returned non-zero exit status 128.
-2026-12-11 13:51:10,762 - INFO - No git history found for kcix, skipping diff generation
-2026-12-11 13:51:10,762 - INFO - 
+2026-12-12 13:48:51,031 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/kcix/filters/DOWNSTREAM_PREFIX_AS204539_IPV4.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/kcix/filters/DOWNSTREAM_PREFIX_AS204539_IPV4.conf']' returned non-zero exit status 128.
+2026-12-12 13:48:51,045 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/kcix/filters/DOWNSTREAM_PREFIX_AS204539_IPV46.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/kcix/filters/DOWNSTREAM_PREFIX_AS204539_IPV46.conf']' returned non-zero exit status 128.
+2026-12-12 13:48:51,064 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/kcix/filtersprefix.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/kcix/filtersprefix.conf']' returned non-zero exit status 128.
+2026-12-12 13:48:51,064 - INFO - No git history found for kcix, skipping diff generation
+2026-12-12 13:48:51,065 - INFO - 
 ======================================================================
-2026-12-11 13:51:10,762 - INFO - Processing config file: china3c.toml
-2026-12-11 13:51:10,762 - INFO - ======================================================================
-2026-12-11 13:51:10,762 - INFO - Found 7 enabled section(s)
-2026-12-11 13:51:10,762 - INFO - 
+2026-12-12 13:48:51,065 - INFO - Processing config file: china3c.toml
+2026-12-12 13:48:51,065 - INFO - ======================================================================
+2026-12-12 13:48:51,065 - INFO - Found 7 enabled section(s)
+2026-12-12 13:48:51,065 - INFO - 
 Processing: CM_IPV6
-2026-12-11 13:51:10,762 - INFO -   AS Number: AS9808
-2026-12-11 13:51:10,762 - INFO -   IPv6: True
-2026-12-11 13:51:10,762 - INFO - Executing command: bgpq4 -6 -b -l define CM_IPV6 AS9808
-2026-12-11 13:51:10,992 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/china3c/filters/CM_IPV6.conf
-2026-12-11 13:51:10,992 - INFO - 
+2026-12-12 13:48:51,065 - INFO -   AS Number: AS9808
+2026-12-12 13:48:51,065 - INFO -   IPv6: True
+2026-12-12 13:48:51,065 - INFO - Executing command: bgpq4 -6 -b -l define CM_IPV6 AS9808
+2026-12-12 13:48:51,433 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/china3c/filters/CM_IPV6.conf
+2026-12-12 13:48:51,433 - INFO - 
 Processing: CM_IPV4
-2026-12-11 13:51:10,992 - INFO -   AS Number: AS9808
-2026-12-11 13:51:10,992 - INFO -   IPv6: False
-2026-12-11 13:51:10,992 - INFO - Executing command: bgpq4 -b -l define CM_IPV4 AS9808
-2026-12-11 13:51:11,257 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/china3c/filters/CM_IPV4.conf
-2026-12-11 13:51:11,257 - INFO - 
+2026-12-12 13:48:51,433 - INFO -   AS Number: AS9808
+2026-12-12 13:48:51,433 - INFO -   IPv6: False
+2026-12-12 13:48:51,433 - INFO - Executing command: bgpq4 -b -l define CM_IPV4 AS9808
+2026-12-12 13:48:51,846 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/china3c/filters/CM_IPV4.conf
+2026-12-12 13:48:51,846 - INFO - 
 Processing: CT_IPV4
-2026-12-11 13:51:11,257 - INFO -   AS Number: AS4134
-2026-12-11 13:51:11,257 - INFO -   IPv6: False
-2026-12-11 13:51:11,257 - INFO - Executing command: bgpq4 -b -l define CT_IPV4 AS4134
-2026-12-11 13:51:11,480 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/china3c/filters/CT_IPV4.conf
-2026-12-11 13:51:11,480 - INFO - 
+2026-12-12 13:48:51,846 - INFO -   AS Number: AS4134
+2026-12-12 13:48:51,846 - INFO -   IPv6: False
+2026-12-12 13:48:51,846 - INFO - Executing command: bgpq4 -b -l define CT_IPV4 AS4134
+2026-12-12 13:48:52,172 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/china3c/filters/CT_IPV4.conf
+2026-12-12 13:48:52,172 - INFO - 
 Processing: CT_IPV6
-2026-12-11 13:51:11,480 - INFO -   AS Number: AS4134
-2026-12-11 13:51:11,480 - INFO -   IPv6: True
-2026-12-11 13:51:11,480 - INFO - Executing command: bgpq4 -6 -b -l define CT_IPV6 AS4134
-2026-12-11 13:51:11,708 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/china3c/filters/CT_IPV6.conf
-2026-12-11 13:51:11,708 - INFO - 
+2026-12-12 13:48:52,172 - INFO -   AS Number: AS4134
+2026-12-12 13:48:52,172 - INFO -   IPv6: True
+2026-12-12 13:48:52,172 - INFO - Executing command: bgpq4 -6 -b -l define CT_IPV6 AS4134
+2026-12-12 13:48:52,498 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/china3c/filters/CT_IPV6.conf
+2026-12-12 13:48:52,498 - INFO - 
 Processing: CU_IPV4
-2026-12-11 13:51:11,708 - INFO -   AS Number: AS4837
-2026-12-11 13:51:11,708 - INFO -   IPv6: False
-2026-12-11 13:51:11,708 - INFO - Executing command: bgpq4 -b -l define CU_IPV4 AS4837
-2026-12-11 13:51:11,887 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/china3c/filters/CU_IPV4.conf
-2026-12-11 13:51:11,887 - INFO - 
+2026-12-12 13:48:52,498 - INFO -   AS Number: AS4837
+2026-12-12 13:48:52,498 - INFO -   IPv6: False
+2026-12-12 13:48:52,498 - INFO - Executing command: bgpq4 -b -l define CU_IPV4 AS4837
+2026-12-12 13:48:52,786 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/china3c/filters/CU_IPV4.conf
+2026-12-12 13:48:52,786 - INFO - 
 Processing: CU_IPV6
-2026-12-11 13:51:11,887 - INFO -   AS Number: AS4837
-2026-12-11 13:51:11,887 - INFO -   IPv6: True
-2026-12-11 13:51:11,887 - INFO - Executing command: bgpq4 -6 -b -l define CU_IPV6 AS4837
-2026-12-11 13:51:12,059 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/china3c/filters/CU_IPV6.conf
-2026-12-11 13:51:12,059 - INFO - 
+2026-12-12 13:48:52,786 - INFO -   AS Number: AS4837
+2026-12-12 13:48:52,787 - INFO -   IPv6: True
+2026-12-12 13:48:52,787 - INFO - Executing command: bgpq4 -6 -b -l define CU_IPV6 AS4837
+2026-12-12 13:48:53,039 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/china3c/filters/CU_IPV6.conf
+2026-12-12 13:48:53,039 - INFO - 
 Processing: ALL
-2026-12-11 13:51:12,060 - INFO -   IPv6 List: REJECTED_PREFIXES_V6
-2026-12-11 13:51:12,060 - INFO -   IPv4 List: REJECTED_PREFIXES_V4
-2026-12-11 13:51:12,104 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/china3c/all.conf
-2026-12-11 13:51:12,104 - INFO - 
+2026-12-12 13:48:53,039 - INFO -   IPv6 List: REJECTED_PREFIXES_V6
+2026-12-12 13:48:53,039 - INFO -   IPv4 List: REJECTED_PREFIXES_V4
+2026-12-12 13:48:53,073 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/china3c/all.conf
+2026-12-12 13:48:53,073 - INFO - 
 Merging 6 file(s)...
-2026-12-11 13:51:12,105 - INFO - Merged to: /__w/BGP-Auto/BGP-Auto/output/china3c/filtersprefix.conf
-2026-12-11 13:51:12,105 - INFO - ✓ Config file china3c.toml processed successfully
-2026-12-11 13:51:12,105 - INFO - 
+2026-12-12 13:48:53,074 - INFO - Merged to: /__w/BGP-Auto/BGP-Auto/output/china3c/filtersprefix.conf
+2026-12-12 13:48:53,074 - INFO - ✓ Config file china3c.toml processed successfully
+2026-12-12 13:48:53,074 - INFO - 
 Generating HTML report...
-2026-12-11 13:51:12,109 - INFO - HTML detail page saved to: /__w/BGP-Auto/BGP-Auto/html/china3c_detail.html
-2026-12-11 13:51:12,109 - INFO - 
+2026-12-12 13:48:53,076 - INFO - HTML detail page saved to: /__w/BGP-Auto/BGP-Auto/html/china3c_detail.html
+2026-12-12 13:48:53,076 - INFO - 
 Generating route change diffs...
-2026-12-11 13:51:12,118 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/china3c/filters/CM_IPV6.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/china3c/filters/CM_IPV6.conf']' returned non-zero exit status 128.
-2026-12-11 13:51:12,136 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/china3c/filters/CM_IPV4.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/china3c/filters/CM_IPV4.conf']' returned non-zero exit status 128.
-2026-12-11 13:51:12,143 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/china3c/filters/CT_IPV4.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/china3c/filters/CT_IPV4.conf']' returned non-zero exit status 128.
-2026-12-11 13:51:12,148 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/china3c/filters/CT_IPV6.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/china3c/filters/CT_IPV6.conf']' returned non-zero exit status 128.
-2026-12-11 13:51:12,153 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/china3c/filters/CU_IPV4.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/china3c/filters/CU_IPV4.conf']' returned non-zero exit status 128.
-2026-12-11 13:51:12,156 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/china3c/filters/CU_IPV6.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/china3c/filters/CU_IPV6.conf']' returned non-zero exit status 128.
-2026-12-11 13:51:12,192 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/china3c/filtersprefix.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/china3c/filtersprefix.conf']' returned non-zero exit status 128.
-2026-12-11 13:51:12,194 - INFO - No git history found for china3c, skipping diff generation
-2026-12-11 13:51:12,195 - INFO - 
+2026-12-12 13:48:53,084 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/china3c/filters/CM_IPV6.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/china3c/filters/CM_IPV6.conf']' returned non-zero exit status 128.
+2026-12-12 13:48:53,099 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/china3c/filters/CM_IPV4.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/china3c/filters/CM_IPV4.conf']' returned non-zero exit status 128.
+2026-12-12 13:48:53,104 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/china3c/filters/CT_IPV4.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/china3c/filters/CT_IPV4.conf']' returned non-zero exit status 128.
+2026-12-12 13:48:53,109 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/china3c/filters/CT_IPV6.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/china3c/filters/CT_IPV6.conf']' returned non-zero exit status 128.
+2026-12-12 13:48:53,113 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/china3c/filters/CU_IPV4.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/china3c/filters/CU_IPV4.conf']' returned non-zero exit status 128.
+2026-12-12 13:48:53,116 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/china3c/filters/CU_IPV6.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/china3c/filters/CU_IPV6.conf']' returned non-zero exit status 128.
+2026-12-12 13:48:53,144 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/china3c/filtersprefix.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/china3c/filtersprefix.conf']' returned non-zero exit status 128.
+2026-12-12 13:48:53,146 - INFO - No git history found for china3c, skipping diff generation
+2026-12-12 13:48:53,147 - INFO - 
 ======================================================================
-2026-12-11 13:51:12,196 - INFO - Processing config file: as-pysio.toml
-2026-12-11 13:51:12,196 - INFO - ======================================================================
-2026-12-11 13:51:12,196 - INFO - Found 2 enabled section(s)
-2026-12-11 13:51:12,196 - INFO - 
+2026-12-12 13:48:53,147 - INFO - Processing config file: as-pysio.toml
+2026-12-12 13:48:53,147 - INFO - ======================================================================
+2026-12-12 13:48:53,148 - INFO - Found 2 enabled section(s)
+2026-12-12 13:48:53,148 - INFO - 
 Processing: DOWNSTREAM_PREFIX_AS_PYSIO_IPV6
-2026-12-11 13:51:12,196 - INFO -   AS Number: AS-PYSIO
-2026-12-11 13:51:12,196 - INFO -   IPv6: True
-2026-12-11 13:51:12,196 - INFO - Executing command: bgpq4 -6 -b -l define DOWNSTREAM_PREFIX_AS_PYSIO_IPV6 AS-PYSIO
-2026-12-11 13:51:12,390 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/as-pysio/filters/DOWNSTREAM_PREFIX_AS_PYSIO_IPV6.conf
-2026-12-11 13:51:12,391 - INFO - 
+2026-12-12 13:48:53,148 - INFO -   AS Number: AS-PYSIO
+2026-12-12 13:48:53,148 - INFO -   IPv6: True
+2026-12-12 13:48:53,148 - INFO - Executing command: bgpq4 -6 -b -l define DOWNSTREAM_PREFIX_AS_PYSIO_IPV6 AS-PYSIO
+2026-12-12 13:48:53,436 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/as-pysio/filters/DOWNSTREAM_PREFIX_AS_PYSIO_IPV6.conf
+2026-12-12 13:48:53,436 - INFO - 
 Processing: DOWNSTREAM_PREFIX_AS_PYSIO_IPV4
-2026-12-11 13:51:12,391 - INFO -   AS Number: AS-PYSIO
-2026-12-11 13:51:12,391 - INFO -   IPv6: False
-2026-12-11 13:51:12,391 - INFO - Executing command: bgpq4 -b -l define DOWNSTREAM_PREFIX_AS_PYSIO_IPV4 AS-PYSIO
-2026-12-11 13:51:12,590 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/as-pysio/filters/DOWNSTREAM_PREFIX_AS_PYSIO_IPV4.conf
-2026-12-11 13:51:12,590 - INFO - 
+2026-12-12 13:48:53,436 - INFO -   AS Number: AS-PYSIO
+2026-12-12 13:48:53,436 - INFO -   IPv6: False
+2026-12-12 13:48:53,436 - INFO - Executing command: bgpq4 -b -l define DOWNSTREAM_PREFIX_AS_PYSIO_IPV4 AS-PYSIO
+2026-12-12 13:48:53,729 - INFO - Saved to: /__w/BGP-Auto/BGP-Auto/output/as-pysio/filters/DOWNSTREAM_PREFIX_AS_PYSIO_IPV4.conf
+2026-12-12 13:48:53,729 - INFO - 
 Merging 2 file(s)...
-2026-12-11 13:51:12,590 - INFO - Merged to: /__w/BGP-Auto/BGP-Auto/output/as-pysio/filtersprefix.conf
-2026-12-11 13:51:12,590 - INFO - ✓ Config file as-pysio.toml processed successfully
-2026-12-11 13:51:12,590 - INFO - 
+2026-12-12 13:48:53,729 - INFO - Merged to: /__w/BGP-Auto/BGP-Auto/output/as-pysio/filtersprefix.conf
+2026-12-12 13:48:53,729 - INFO - ✓ Config file as-pysio.toml processed successfully
+2026-12-12 13:48:53,729 - INFO - 
 Generating HTML report...
-2026-12-11 13:51:12,591 - INFO - HTML detail page saved to: /__w/BGP-Auto/BGP-Auto/html/as-pysio_detail.html
-2026-12-11 13:51:12,591 - INFO - 
+2026-12-12 13:48:53,730 - INFO - HTML detail page saved to: /__w/BGP-Auto/BGP-Auto/html/as-pysio_detail.html
+2026-12-12 13:48:53,730 - INFO - 
 Generating route change diffs...
-2026-12-11 13:51:12,594 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/as-pysio/filters/DOWNSTREAM_PREFIX_AS_PYSIO_IPV6.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/as-pysio/filters/DOWNSTREAM_PREFIX_AS_PYSIO_IPV6.conf']' returned non-zero exit status 128.
-2026-12-11 13:51:12,597 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/as-pysio/filters/DOWNSTREAM_PREFIX_AS_PYSIO_IPV4.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/as-pysio/filters/DOWNSTREAM_PREFIX_AS_PYSIO_IPV4.conf']' returned non-zero exit status 128.
-2026-12-11 13:51:12,600 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/as-pysio/filtersprefix.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/as-pysio/filtersprefix.conf']' returned non-zero exit status 128.
-2026-12-11 13:51:12,600 - INFO - No git history found for as-pysio, skipping diff generation
-2026-12-11 13:51:12,600 - INFO - 
+2026-12-12 13:48:53,732 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/as-pysio/filters/DOWNSTREAM_PREFIX_AS_PYSIO_IPV6.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/as-pysio/filters/DOWNSTREAM_PREFIX_AS_PYSIO_IPV6.conf']' returned non-zero exit status 128.
+2026-12-12 13:48:53,734 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/as-pysio/filters/DOWNSTREAM_PREFIX_AS_PYSIO_IPV4.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/as-pysio/filters/DOWNSTREAM_PREFIX_AS_PYSIO_IPV4.conf']' returned non-zero exit status 128.
+2026-12-12 13:48:53,736 - WARNING - Failed to get git history for /__w/BGP-Auto/BGP-Auto/output/as-pysio/filtersprefix.conf: Command '['git', 'log', '-5', '--pretty=format:%H|%ai|%an|%s', '--', 'output/as-pysio/filtersprefix.conf']' returned non-zero exit status 128.
+2026-12-12 13:48:53,737 - INFO - No git history found for as-pysio, skipping diff generation
+2026-12-12 13:48:53,737 - INFO - 
 Generating main index page...
-2026-12-11 13:51:12,600 - INFO - Main index saved to: /__w/BGP-Auto/BGP-Auto/html/index.html
+2026-12-12 13:48:53,737 - INFO - Main index saved to: /__w/BGP-Auto/BGP-Auto/html/index.html
